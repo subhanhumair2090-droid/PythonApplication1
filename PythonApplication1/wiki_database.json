@@ -1,0 +1,17 @@
+{
+    "python": {
+        "category": "Technology",
+        "title": "Python (Programming Language)",
+        "content": "Python is a high-level, general-purpose programming language. Its design philosophy emphasises code readability with the use of significant indentation. Python is dynamically typed and garbage-collected.\n\nKey Concepts:\n  \u2022  Variables & Data Types\n  \u2022  Control Flow (if/else, loops)\n  \u2022  Object-Oriented Programming\n  \u2022  Extensive Standard Library"
+    },
+    "black hole": {
+        "category": "Science",
+        "title": "Black Hole",
+        "content": "A black hole is a region of spacetime where gravity is so strong that nothing \u2014 including light or other electromagnetic waves \u2014 has enough energy to escape its event horizon.\n\nFormation:\n  Usually formed when massive stars collapse at the end of their life cycle.\n\nFamous Examples:\n  \u2022  Sagittarius A*   \u2014  centre of the Milky Way\n  \u2022  TON 618          \u2014  ultramassive black hole"
+    },
+    "stoicism": {
+        "category": "Philosophy",
+        "title": "Stoicism",
+        "content": "Stoicism is a school of Hellenistic philosophy founded by Zeno of Citium in Athens in the early 3rd century BC. It teaches the development of self-control and fortitude as a means of overcoming destructive emotions.\n\nCore Pillars:\n  1.  Dichotomy of Control  \u2014  Focus only on what you can change.\n  2.  Amor Fati             \u2014  Love your fate.\n  3.  Memento Mori          \u2014  Remember you must die."
+    }
+}
